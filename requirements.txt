@@ -1,0 +1,7 @@
+pandas
+numpy
+torch
+torchvision
+transformers
+pillow
+tqdm
